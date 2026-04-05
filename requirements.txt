@@ -1,0 +1,6 @@
+discord.py==2.3.2
+python-dotenv==1.1.1
+pytz==2023.3
+yt_dlp==2025.10.14
+pymongo
+PyNaCl
